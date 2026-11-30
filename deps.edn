@@ -12,6 +12,7 @@
         paradise/virtualizer {:git/url "https://github.com/Paradise-Chat/Virtualizer.git"
                                 :git/sha "63b531c81d6634ad6c6e18188d5abebcbc472b7d"
                                 }
+        #_{:local/root "../Virtualizer"}
         jtk-dvlp/cljs-workers {:git/url "https://github.com/Paradise-Chat/cljs-workers.git"
                                :git/sha "9d52ca9097702ae640836b9b299a5720f312868a"}
         org.babashka/sci {:mvn/version "0.12.51"}
